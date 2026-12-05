@@ -1,0 +1,113 @@
+<html>
+<head>
+    <style>
+        .div1 {
+            width: 600px;
+            height: 600px;
+            border: 2px solid black;
+            position: relative;
+        }
+        .div2 {
+            width: 200px;
+            height: 200px;
+            border: 2px solid black;
+            position: absolute;
+            top: 100px;
+            left: 100px;
+        }
+        .div3 {
+            width: 50px;
+            height: 50px;
+            border: 2px solid black;
+            position: absolute;
+            top: 20px;
+            left: 10px;
+        }
+        .mybtn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: blue;
+            border-radius: 4px;
+            padding: 6px;
+            color: white;
+            border: 0px;
+        }
+        .stikyp{
+            position: sticky;
+            top: 7px;
+            background-color: red;
+        }
+        .div4{
+            z-index: 1;
+            background-color: red;
+            height: 500px;
+            width: 500px;
+            position: absolute;
+            top: 1000px;
+        }
+         .div5{
+            z-index: -2;
+             background-color: blue;
+            height: 350px;
+            width: 350px;
+            position: absolute;
+            top: 900px;
+        }
+         .div6{
+            z-index: 4;
+             background-color:green;
+            height: 100px;
+            width: 600px;
+             position: absolute;
+    top: 950px;
+        }
+        .div6:hover,.div4:hover, .div5:hover{
+            z-index: 100;
+        }
+    </style>
+    <body>
+    <div class="div1">
+        outer idv
+        <div class="div2">
+            inner div
+        <div class="div3">inner most</div>
+        </div>
+    </div>
+    <button type="button" class="mybtn">contact us</button>
+    <p>The position property controls how an elementabsolute && relative: it will apply total screen but we don’t wan that we want a particular div in that we want to inner div at absolute position. So need to keep inner loop absolute  from top xpx and left ypx ,and outer loop should be relative.
+Now we want innermostdiv  is absolute in inner div, here we no need to write relate for innerdiv. Because the out div apply all this div’s
+•	A common pattern is:
+o	Parent: position: relative
+o	roperty controls how an elementThe position property controls how an elementThe position property controls how an elementdocument. </p>
+    <p class="stikyp">The position property controlsThe position property controls how an elementThe position property controls how an elementThe position property controls how an element how an element is positioned in the document.</p>
+    <p>The position property controlsThe position property controls how an elementThe position property controls how an elementThe position property controls how an elementThe position property controls how an elementThe position property absolute && relative: it will apply total screen but we don’t wan that we want a particular div in that we want to inner div at absolute position. So need to keep inner loop absolute  from top xpx and left ypx ,and outer loop should be relative.
+Now we want innermostdiv  is absolute in inner div, here we no need to write relate for innerdiv. Because the out div apply all this div’s
+•	A common pattern is:
+o	Parent: position: relative
+o	Child: position: absolute
+Position:fixed --- It remains in the same visual position while the page scrolls.
+Position:sticky -- position: sticky allows an element to behave normally until a specified scroll threshold is reached. It will fixed at reaced position.
+absolute && relative: it will apply total screen but we don’t wan that we want a particular div in that we want to inner div at absolute position. So need to keep inner loop absolute  from top xpx and left ypx ,and outer loop should be relative.
+Now we want innermostdiv  is absolute in inner div, here we no need to write relate for innerdiv. Because the out div apply all this div’s
+•	A common pattern is:
+o	Parent: position: relative
+o	Child: position: absolute
+Position:fixed --- It remains in the same visual position while the page scrolls.
+Position:sticky -- position: sticky allows an element to behave normally until a specified scroll threshold is reached. It will fixed at reaced position.
+absolute && relative: it will apply total screen but we don’t wan that we want a particular div in that we want to inner div at absolute position. So need to keep inner loop absolute  from top xpx and left ypx ,and outer loop should be relative.
+Now we want innermostdiv  is absolute in inner div, here we no need to write relate for innerdiv. Because the out div apply all this div’s
+•	A common pattern is:
+o	Parent: position: relative
+o	Child: position: absolute
+Position:fixed --- It remains in the same visual position while the page scrolls.
+Position:sticky -- position: sticky allows an element to behave normally until a specified scroll threshold is reached. It will fixed at reaced position.
+controls how an element how an element is positioned in the document..</p>
+ent to behave normally until a specified scroll threshold is reached. It will fixed at reaced position.
+</p>
+<div class="div4"></div>
+<div class="div5"></div>
+<div class="div6"></div>
+</body>
+</head>
+</html>
